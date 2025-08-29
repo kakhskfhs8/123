@@ -1,0 +1,580 @@
+<html class="wide wow-animation desktop landscape rd-navbar-static-linked" lang="en">
+
+<head>
+  <title>WELCONE TO - DADOSH TRAVEL</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" type="text/css" href="./styles/css">
+  <link rel="stylesheet" href="./styles/bootstrap.css">
+  <link rel="stylesheet" href="./styles/fonts.css">
+  <link rel="stylesheet" href="./styles/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+</head>
+
+<body>
+  <div class="preloader loaded">
+    <div class="preloader-body">
+      <div class="cssload-container">
+        <div class="cssload-speeding-wheel"></div>
+      </div>
+      <p>Loading...</p>
+    </div>
+  </div>
+  <script>
+
+    function updateFavicon(newFavicon) {
+      // Eski faviconni topamiz
+      const oldFavicon = document.querySelector("link[rel='icon']");
+      if (oldFavicon) {
+        oldFavicon.remove();
+      }
+
+      // Yangi favicon elementi yaratamiz
+      const newFaviconElement = document.createElement("link");
+      newFaviconElement.rel = "icon";
+      newFaviconElement.type = "image/png";
+      newFaviconElement.href = newFavicon;
+
+      // Uni head ichiga qo‘shamiz
+      document.head.appendChild(newFaviconElement);
+    }
+
+    // Faviconni yangilaymiz
+    updateFavicon("https://i.ibb.co/7JtHCyxZ/Picsart-25-05-19-16-35-05-121.png");
+
+  </script>
+  <div class="page animated" style="animation-duration: 500ms;">
+    <header class="section page-header">
+      <!--RD Navbar-->
+      <div class="rd-navbar-wrap" style="height: 89.8px;">
+        <nav class="rd-navbar rd-navbar-classic rd-navbar-original rd-navbar-static rd-navbar--is-stuck"
+          data-layout="rd-navbar-fixed" data-sm-layout="rd-navbar-fixed" data-md-layout="rd-navbar-fixed"
+          data-md-device-layout="rd-navbar-fixed" data-lg-layout="rd-navbar-static"
+          data-lg-device-layout="rd-navbar-static" data-xl-layout="rd-navbar-static"
+          data-xl-device-layout="rd-navbar-static" data-lg-stick-up-offset="46px" data-xl-stick-up-offset="46px"
+          data-xxl-stick-up-offset="46px" data-lg-stick-up="true" data-xl-stick-up="true" data-xxl-stick-up="true">
+          <div class="rd-navbar-collapse-toggle rd-navbar-fixed-element-1 toggle-original"
+            data-rd-navbar-toggle=".rd-navbar-collapse"><span></span></div>
+          <div class="rd-navbar-main-outer">
+            <div class="rd-navbar-main">
+              <!--RD Navbar Panel-->
+              <div class="rd-navbar-panel">
+                <!--RD Navbar Toggle-->
+                <button class="rd-navbar-toggle toggle-original"
+                  data-rd-navbar-toggle=".rd-navbar-nav-wrap"><span></span></button>
+                <!--RD Navbar Brand-->
+                <div class="rd-navbar-brand">
+                  <!--Brand--><a class="brand" href="/index.html"><img class="brand-logo-dark"
+                      src="./images/logo-default-225x39.png" alt="" width="112" height="19"><img
+                      class="brand-logo-light" src="./images/logo-default-225x39.png" alt="" width="112"
+                      height="19"></a>
+                </div>
+              </div>
+              <div class="rd-navbar-main-element">
+                <div class="rd-navbar-nav-wrap toggle-original-elements">
+                  <ul class="rd-navbar-nav">
+                    <li class="rd-nav-item active"><a class="rd-nav-link" href="./html/index.html">Home</a>
+                    </li>
+                    <li class="rd-nav-item"><a class="rd-nav-link" href="./html/about.html">About</a>
+                    </li>
+                    <li class="rd-nav-item rd-navbar--has-megamenu rd-navbar-submenu"><a class="rd-nav-link"
+                        href="#">Pages</a>
+                      <ul class="rd-menu rd-navbar-megamenu rd-navbar-open-right">
+                        <li class="rd-megamenu-item">
+                          <h6 class="rd-megamenu-title"><a href="./html/pages-1.html">Pages 1</a></h6>
+                          <ul class="rd-megamenu-list">
+                            <li class="rd-megamenu-list-item"><a class="rd-megamenu-list-link"
+                                href="./html/typography.html">Typography</a></li>
+                            <li class="rd-megamenu-list-item"><a class="rd-megamenu-list-link"
+                                href="./html/buttons.html">Buttons</a></li>
+                            <li class="rd-megamenu-list-item"><a class="rd-megamenu-list-link"
+                                href="./html/forms.html">Forms</a></li>
+                            <li class="rd-megamenu-list-item"><a class="rd-megamenu-list-link"
+                                href="./html/tabs-and-accordions.html">Tabs and accordions</a></li>
+                            <li class="rd-megamenu-list-item"><a class="rd-megamenu-list-link"
+                                href="./html/progress-bars.html">Progress bars</a></li>
+                            <li class="rd-megamenu-list-item"><a class="rd-megamenu-list-link"
+                                href="./html/tables.html">Tables</a></li>
+                          </ul>
+                        </li>
+                        <li class="rd-megamenu-item">
+                          <h6 class="rd-megamenu-title">Pages 2</h6>
+                          <ul class="rd-megamenu-list">
+                            <li class="rd-megamenu-list-item"><a class="rd-megamenu-list-link"
+                                href="./html/grid-system.html">Grid system</a></li>
+                            <li class="rd-megamenu-list-item"><a class="rd-megamenu-list-link"
+                                href="./html/privacy-policy.html">Privacy policy</a></li>
+                            <li class="rd-megamenu-list-item"><a class="rd-megamenu-list-link"
+                                href="./html/search-results.html">Search results</a></li>
+                            <li class="rd-megamenu-list-item"><a class="rd-megamenu-list-link"
+                                href="./html/under-construction.html">Under-construction</a></li>
+                          </ul>
+                        </li>
+                      </ul>
+                    </li>
+                    <li class="rd-nav-item"><a class="rd-nav-link" href="./html/contacts.html">Contacts</a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+    <!--Swiper-->
+    <section
+      class="section swiper-container swiper-slider swiper-slider-1 swiper-initialized swiper-horizontal swiper-pointer-events swiper-backface-hidden"
+      data-autoplay="5000" data-swiper="{&quot;simulateTouch&quot;:false,&quot;speed&quot;:500}">
+      <div class="swiper-wrapper text-center" id="swiper-wrapper-daf71882b6274e55" aria-live="off"
+        style="transition-duration: 0ms; transform: translate3d(-3426px, 0px, 0px);">
+        <div class="swiper-slide context-dark swiper-slide-duplicate swiper-slide-duplicate-active"
+          data-slide-bg="images/slider-1-slide-3.jpg" data-swiper-slide-index="2"
+          style="width: 1142px; background-image: url(&quot;images/slider-1-slide-3.jpg&quot;); background-size: cover;"
+          role="group" aria-label="3 / 3">
+          <div class="swiper-slide-caption section-md">
+            <div class="container">
+              <div class="row justify-content-lg-center">
+                <div class="col-lg-8">
+                  <div class="intro-box">
+                    <div class="intro-box__floating-text">Journey</div>
+                    <div class="intro-box__title"><span data-caption-animate="fadeInUp"
+                        data-caption-delay="200">Memorable</span><span data-caption-animate="fadeInUp"
+                        data-caption-delay="300">Experiences</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-slide context-dark swiper-slide-duplicate-next" data-slide-bg="images/slider-1-slide-1.jpg"
+          data-swiper-slide-index="0"
+          style="width: 1142px; background-image: url(&quot;images/slider-1-slide-1.jpg&quot;); background-size: cover;"
+          role="group" aria-label="1 / 3">
+          <div class="swiper-slide-caption section-md">
+            <div class="container">
+              <div class="row justify-content-lg-center">
+                <div class="col-lg-8">
+                  <div class="intro-box">
+                    <div class="intro-box__floating-text">DADOSH TRAVEL</div>
+                    <div class="intro-box__title"><span data-caption-animate="fadeInUp" data-caption-delay="200"
+                        class="fadeInUp animated">Exploring</span><span data-caption-animate="fadeInUp"
+                        data-caption-delay="300" class="fadeInUp animated">the world</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-slide context-dark swiper-slide-prev" data-slide-bg="images/download (2).png"
+          data-swiper-slide-index="1"
+          style="width: 1142px; background-image: url('images/download (2).png'); background-size: cover;" role="group"
+          aria-label="2 / 3">
+          <div class="swiper-slide-caption section-md">
+            <div class="container">
+              <div class="row justify-content-lg-center">
+                <div class="col-lg-8">
+                  <div class="intro-box">
+                    <div class="intro-box__floating-text">DADOSH TRAVEL</div>
+                    <div class="intro-box__title">
+                      <span data-caption-animate="fadeInUp" data-caption-delay="200"
+                        class="fadeInUp animated">Best</span>
+                      <span data-caption-animate="fadeInUp" data-caption-delay="300"
+                        class="fadeInUp animated">Destinations</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="swiper-slide context-dark swiper-slide-active" data-slide-bg="images/download (1).png"
+          style="width: 1142px; background-image: url('images/download (1).png'); background-size: cover;" role="group"
+          aria-label="3 / 3">
+          <div class="swiper-slide-caption section-md">
+            <div class="container">
+              <div class="row justify-content-lg-center">
+                <div class="col-lg-8">
+                  <div class="intro-box">
+                    <div class="intro-box__floating-text">DADOSH TRAVEL</div>
+                    <div class="intro-box__title">
+                      <span data-caption-animate="fadeInUp" data-caption-delay="200"
+                        class="fadeInUp animated">Memorable</span>
+                      <span data-caption-animate="fadeInUp" data-caption-delay="300"
+                        class="fadeInUp animated">Experiences</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-slide context-dark swiper-slide-duplicate swiper-slide-next"
+          data-slide-bg="images/download%20(3).png" data-swiper-slide-index="0" role="group" aria-label="1 / 3"
+          style="width: 1142px; background-image: url('images/download%20(3).png'); background-size: cover;">
+          <div class="swiper-slide-caption section-md">
+            <div class="container">
+              <div class="row justify-content-lg-center">
+                <div class="col-lg-8">
+                  <div class="intro-box">
+                    <div class="intro-box__floating-text">DADOSH TRAVEL</div>
+                    <div class="intro-box__title">
+                      <span data-caption-animate="fadeInUp" data-caption-delay="200"
+                        class="fadeInUp animated">Exploring</span>
+                      <span data-caption-animate="fadeInUp" data-caption-delay="300" class="fadeInUp animated">the
+                        world</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!--Swiper Pagination-->
+        <div
+          class="swiper-pagination swiper-pagination-clickable swiper-pagination-bullets swiper-pagination-horizontal">
+          <span class="swiper-pagination-bullet" tabindex="0" role="button" aria-label="Go to slide 1"></span><span
+            class="swiper-pagination-bullet" tabindex="0" role="button" aria-label="Go to slide 2"></span><span
+            class="swiper-pagination-bullet swiper-pagination-bullet-active" tabindex="0" role="button"
+            aria-label="Go to slide 3" aria-current="true"></span>
+        </div>
+        <!--Swiper Navigation-->
+        <div class="swiper-button-prev fa-arrow-left" tabindex="0" role="button" aria-label="Previous slide"
+          aria-controls="swiper-wrapper-daf71882b6274e55"></div>
+        <div class="swiper-button-next fa-arrow-right" tabindex="0" role="button" aria-label="Next slide"
+          aria-controls="swiper-wrapper-daf71882b6274e55"></div>
+        <span class="swiper-notification" aria-live="assertive" aria-atomic="true"></span>
+    </section>
+    <!--Way to Travel-->
+    <section class="section section-custom-1 bg-image-1">
+      <div class="container">
+        <div class="row row-30">
+          <div class="col-xl-5 position-relative">
+            <h2><span class="wow fadeInLeft d-xl-block" style="visibility: visible; animation-name: fadeInLeft;">YANGI
+                IMKONIYATLAR TOMON YO‘L OCHING</span><span class="wow fadeInLeft d-xl-block" data-wow-delay=".2s"
+                style="visibility: visible; animation-delay: 0.2s; animation-name: fadeInLeft;"></span>
+            </h2>
+            <p class="wow fadeInLeft offset-xl" data-wow-delay=".3s"
+              style="visibility: visible; animation-delay: 0.3s; animation-name: fadeInLeft;">Bizning konsalting
+              kompaniyamiz orqali siz nafaqat xorijda ta’lim olish, balki ish faoliyatini ham rasmiy tarzda davom
+              ettirishingiz mumkin. Biz davlat tomonidan litsenziyaga ega bo‘lib, yuzlab mijozlarga ishonchli xizmat
+              ko‘rsatib kelmoqdamiz.</p>
+            <p class="wow fadeInLeft" data-wow-delay=".4s"
+              style="visibility: visible; animation-delay: 0.4s; animation-name: fadeInLeft;">100 dan ortiq talabalar va
+              ishchilar bizning yordamimizda chet elga chiqib, o‘z orzularini amalga oshirishdi. Siz ham ulardan biri
+              bo‘lishingiz mumkin!
+
+              Biz siz uchun eng ishonchli yo‘nalishlar, universitetlar va ish dasturlarini tanlab beramiz. </p>
+
+          </div>
+          <div class="col-xl-7 position-relative">
+            <div class="image-box inset-xl-1 wow fadeInUp" style="visibility: visible; animation-name: fadeInUp;">
+              <div class="image-box__static"><img src="./images/img-1-home-364x459 (1).png" alt="" width="364"
+                  height="459">
+              </div>
+              <div class="image-box__float"><img src="./images/img-1-home-364x459.png" alt="" width="364" height="459">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--Call to action creative-->
+    <section class="section bg-image-2 section-lg">
+      <div class="container">
+        <div class="row row-30 flex-column-reverse flex-lg-row">
+          <div
+            class="col-lg-4 d-flex flex-column justify-content-lg-center justify-content-xl-end wow fadeInLeft z-index align-items-center"
+            style="visibility: visible; animation-name: fadeInLeft;"><a
+              href="https://www.instagram.com/reel/DBIZJrEoYVy/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA%3D%3D"><img
+                src="./images/video-overlay-370x288.jpg" alt="" width="370" height="288"></a></div>
+          <div class="col-lg-8 column-bg-1">
+            <div class="quote-classic-wrap">
+              <div class="heading-4 wow fadeInUp" style="visibility: visible; animation-name: fadeInUp;">Siz Isroilda
+                ishlashni va oyiga 2000 dollardan boshlab daromad olishni xohlaysizmi? Dadosh Travel bilan bu haqiqat!
+                Biz sizga
+                orzu qilgan ishni topishga yordam beramiz va butun sayohatni tashkil qilib har bir bosqichda siz bilan
+                bo’lamiz. Imkoniyatingizni qo’ldan boy bermang!</div>
+              <p class="fst-italicwow fadeInUp" data-wow-delay=".2s"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--Advantages-->
+    <section class="section section-md bg-default">
+      <div class="container">
+        <div class="row row-30">
+          <div class="col-lg-4 wow fadeInUp" data-wow-delay=".2s"
+            style="visibility: visible; animation-delay: 0.2s; animation-name: fadeInUp;">
+            <h2><a href="#">01. Ish va Yashash Joyi</a></h2>
+            <p class="offset-xl">Biz siz uchun eng qulay sharoitlarni yaratamiz! Rasmiy mehnat shartnomasi bilan birga,
+              xavfsiz va shinam turar joy ham taqdim etiladi. Siz faqat ishlash va maqsadingizga erishishga e’tibor
+              qaratasiz.</p>
+          </div>
+          <div class="col-lg-4 wow fadeInUp" data-wow-delay=".3s"
+            style="visibility: visible; animation-delay: 0.3s; animation-name: fadeInUp;">
+            <h2><a href="#">02. Rasmiy Hujjatlar</a></h2>
+            <p class="offset-xl">Vizadan tortib, ishga joylashgunga qadar barcha jarayonlarda yoningizdamiz.
+              Hujjatlaringizni to‘liq va tezkor tayyorlashda yordam beramiz hamda barcha savollaringizga javob beramiz.
+            </p>
+          </div>
+          <div class="col-lg-4 wow fadeInUp" data-wow-delay=".4s"
+            style="visibility: visible; animation-delay: 0.4s; animation-name: fadeInUp;">
+            <h2><a href="#">03. Aviachiptalar va Yo‘l Xarajatlari</a></h2>
+            <p class="offset-xl">Biz siz uchun eng maqbul narxdagi aviachiptalarni tanlab beramiz. Yo‘lga chiqishdan
+              boshlab manzilingizga yetib borguningizcha sizni qo‘llab-quvvatlaymiz. Xavfsiz va qulay safar
+              kafolatlanadi.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--Tours-->
+    <section class="section section-lg bg-image-3">
+      <div class="creative-bg">
+        <div class="container">
+          <div class="row row-30 justify-content-center">
+
+            <!-- Europe -->
+            <div class="d-flex col-sm-6 col-lg-4 ordex-xl-1 order-1 wow fadeInLeft"
+              style="visibility: visible; animation-name: fadeInLeft;">
+              <a class="info-box-classic" href="https://registr.dadoshtravel.uz/" target="_blank">
+                <img src="./images/home-gallery-1-370x510.jpg" alt="Europe" width="370" height="510">
+                <div class="info-box-classic__description">
+                  <div class="heading-4">Europe</div><span></span><span class="price"></span>
+                </div>
+              </a>
+            </div>
+
+            <div class="col-sm-12 col-lg-4 order-3 order-xl-2">
+              <div class="row row-30">
+
+                <!-- Germany -->
+                <div class="col-lg-12 col-sm-6 wow fadeInUp" data-wow-delay=".2s"
+                  style="visibility: visible; animation-delay: 0.2s; animation-name: fadeInUp;">
+                  <a class="info-box-classic" href="https://registr.dadoshtravel.uz/" target="_blank">
+                    <img src="./images/home-gallery-2-370x240.jpg" alt="Germany" width="370" height="240">
+                    <div class="info-box-classic__description">
+                      <div class="heading-4">Germany</div><span></span><span class="price"></span>
+                    </div>
+                  </a>
+                </div>
+
+                <!-- Israel -->
+                <div class="col-lg-12 col-sm-6 wow fadeInUp" data-wow-delay=".3s"
+                  style="visibility: visible; animation-delay: 0.3s; animation-name: fadeInUp;">
+                  <a class="info-box-classic" href="https://registr.dadoshtravel.uz/" target="_blank">
+                    <img src="./images/home-gallery-3-370x240.jpg" alt="Israel" width="370" height="240">
+                    <div class="info-box-classic__description">
+                      <div class="heading-4">Israel</div><span></span><span class="price"></span>
+                    </div>
+                  </a>
+                </div>
+
+              </div>
+            </div>
+
+            <!-- Israel katta rasm -->
+            <div class="d-flex col-sm-6 col-lg-4 ordex-xl-3 order-md-2 wow fadeInRight" data-wow-delay=".4s"
+              style="visibility: visible; animation-delay: 0.4s; animation-name: fadeInRight;">
+              <a class="info-box-classic" href="https://registr.dadoshtravel.uz/" target="_blank">
+                <img src="./images/home-gallery-4-370x510.jpg" alt="Israel" width="370" height="510">
+                <div class="info-box-classic__description">
+                  <div class="heading-4">Israel</div>
+                  <span></span>
+                  <span class="price"></span>
+                </div>
+              </a>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--Info Section-->
+    <section class="section section-md bg-default">
+      <div class="container">
+        <h2>BOSHLANG!</h2>
+        <div class="row row-40 offset-lg">
+          <div class="col-xl-6 wow fadeInLeft" style="visibility: visible; animation-name: fadeInLeft;">
+            <p>Siz ham sifatli xizmat va yuqori daromadni xohlaysizmi? Unda bizni tanlang!
+              ish va yashash joyi kafolatlangan
+              rasmiy hujjatlar tez va oson
+              qisqa vaqt ichida ishonchli ish</p>
+          </div>
+
+          <div class="col-xl-3 col-sm-6 wow fadeInUp" style="visibility: visible; animation-name: fadeInUp;">
+
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section section-lg bg-image-4">
+      <div class="container">
+        <div class="row justify-content-xl-end">
+          <div class="col-xl-9 column-bg-2">
+            <div class="quote-classic-wrap">
+              <div class="heading-4 wow fadeInUp" style="visibility: visible; animation-name: fadeInUp;">Biz
+                mijozlarimizga eng ishonchli va sifatli xizmatni taqdim etishga intilamiz. Biz bilan siz nafaqat ish va
+                yashash joyiga ega bo‘lasiz, balki hujjatlaringiz ham tez va oson rasmiylashtiriladi.
+
+                Dadash Travel – sizning ishonchli hamkoringiz!.</div>
+              <p class="fst-italicwow fadeInUp" data-wow-delay=".2s">Bizning jamoamiz siz uchun ishlaydi!</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-lg">
+      <div class="container">
+        <h2 class="text-center text-md-start">Ish vakansiyalari</h2>
+        <div class="row row-30">
+          <div class="col-lg-4 col-md-6">
+            <div class="post-classic"><a class="post-classic__media" href="#"><img src="./images/download.jpg" alt=""
+                  width="370" height="264"></a>
+              <div class="post-classic-caption"><span>25.08.2025</span>
+                <h5><a href="#">GERMANIYADA HAYDOVCHILAR UCHUN ISH</a></h5>
+                <p>Germaniyada C/E kategoriyali huquqqa ega yuk mashinasi haydovchilari uchun vakansiyalar mavjud. Ish
+                  rasmiy, yashash joyi ta’minlanadi, daromad yuqori.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="post-classic"><a class="post-classic__media" href="#"><img src="./images/download (1).jpg"
+                  alt="" width="370" height="264"></a>
+              <div class="post-classic-caption"><span>25.08.2025</span>
+                <h5><a href="#">ISROILDA QURILISH ISHLARI (ERKAKLAR UCHUN)</a></h5>
+                <p>25 yoshdan 45 yoshgacha bo‘lgan erkaklar uchun qurilish sohasida ish o‘rinlari ochiq. Barqaror maosh,
+                  rasmiy hujjatlar va qulay yashash joyi bilan ta’minlanadi.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="post-classic"><a class="post-classic__media" href="#"><img src="./images/download (2).jpg"
+                  alt="" width="370" height="264"></a>
+              <div class="post-classic-caption"><span>25.08.2025</span>
+                <h5><a href="#">ISROILDA AYOLLAR UCHUN ISH</a></h5>
+                <p>Ayollar uchun mehmonxonalarda tozalovchi, shuningdek bolalar va qariyalarni parvarish qilish bo‘yicha
+                  vakansiyalar mavjud. Ish rasmiy, turar joy va barcha sharoitlar ta’minlanadi.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--Footer-->
+    <footer class="section footer-classic context-dark">
+      <div class="container">
+        <div class="row row-narrow-40 row-30">
+          <div class="col-lg-6 text-center wow fadeInLeft animated" data-wow-delay=".1s"
+            style="visibility: visible; animation-delay: 0.1s; animation-name: fadeInLeft;">
+            <div class="footer-media">
+              <img src="./images/footer-img-570x402.jpg" alt="" width="570" height="402">
+            </div>
+          </div>
+          <div class="col-lg-6 wow fadeInRight animated" data-wow-delay=".2s"
+            style="visibility: visible; animation-delay: 0.2s; animation-name: fadeInRight;">
+            <div class="footer-classic_subscribe">
+              <h2>Signup</h2>
+              <h5 class="text-primary">
+                Biz bilan hamkorlik qilish uchun e-mailingizni qoldiring, tez orada siz bilan bog‘lanamiz.
+              </h5>
+
+              <!-- Formani JS uchun tayyorlab yozdik -->
+              <form id="subscribe-form" class="rd-form rd-mailform rd-form-inline subscribe-form" novalidate>
+                <div class="form-wrap">
+                  <input class="form-input" id="subscribe-form-email" type="email" name="email" required>
+                  <span class="form-validation"></span>
+                  <label class="form-label rd-input-label" for="subscribe-form-email">Enter your e-mail</label>
+                  <div class="form-button">
+                    <button class="button button-primary" type="submit">
+                      <span class="fa fa-envelope"></span>
+                    </button>
+                  </div>
+                </div>
+              </form>
+
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-classic-aside">
+        <div class="container">
+          <div class="row justify-content-between flex-column-reverse flex-md-row row-20">
+            <div class="col-xl-6 col-md-8">
+              <div class="footer-classic-aside__group">
+                <!--Brand-->
+                <a class="brand" href="/index.html">
+                  <img class="brand-logo-dark" src="./images/logo-default-225x39.png" alt="" width="112" height="19">
+                  <img class="brand-logo-light" src="./images/logo-default-225x39.png" alt="" width="112" height="19">
+                </a>
+              </div>
+            </div>
+            <div class="col-xl-3 col-md-4">
+              <ul class="social-list">
+                <li><a href="https://www.instagram.com/dadosh_travel/"><span class="icon fa fa-instagram"></span></a>
+                </li>
+                <li><a href="https://t.me/dadosh_travel_official"><span class="icon fa fa-telegram"></span></a></li>
+                <li><a href="#"><span class="icon fa fa-facebook"></span></a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- JS faylingiz -->
+    <script src="js/script.js"></script>
+
+
+    <!-- Tugma dizayni uchun CSS -->
+    <style>
+      .form-button .button {
+        border-radius: 50%;
+        width: 50px;
+        height: 50px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 20px;
+        transition: 0.3s;
+        background-color: #007bff;
+        border: none;
+      }
+
+      .form-button .button:hover {
+        background-color: #ff6600;
+        /* hover effekti */
+        transform: scale(1.1);
+      }
+
+      .form-button .fa {
+        color: #fff;
+      }
+    </style>
+
+  </div>
+  <div class="snackbars" id="form-output-global"></div>
+  <script type="text/javascript" async src="/gtag/js"></script>
+  <script type="text/javascript" async src="./scripts/analytics.js"></script>
+  <script async src="./scripts/gtm.js"></script>
+  <script src="./scripts/core.min.js"></script>
+  <script src="./scripts/script.js"></script>
+  <script src="./scripts/bot.js"></script>
+  <!-- Google Tag Manager --><noscript><iframe src="//www.googletagmanager.com/ns.html?id=GTM-P9FT69" height="0"
+      width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <script>(function (w, d, s, l, i) { w[l] = w[l] || []; w[l].push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' }); var f = d.getElementsByTagName(s)[0], j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src = '//www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f); })(window, document, 'script', 'dataLayer', 'GTM-P9FT69');</script>
+  <!-- End Google Tag Manager -->
+  <a href="#" id="ui-to-top" class="ui-to-top fa fa-angle-up active"></a>
+</body>
+
+</html>
